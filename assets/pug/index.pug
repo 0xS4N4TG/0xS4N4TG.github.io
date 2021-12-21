@@ -1,0 +1,292 @@
+doctype html
+html
+  head
+    meta(charset='utf-8')
+    meta(http-equiv='X-UA-Compatible' content='IE=edge')
+    title Sanat Gupta
+    meta(name='viewport' content='width=device-width, initial-scale=1')
+    link(rel='stylesheet' href='https://unicons.iconscout.com/release/v4.0.0/css/line.css')
+    link(rel='stylesheet' href='./assets/scss/style.css')
+    link(rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css')
+    script(src='https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.1.9/p5.js' type='text/javascript')
+    script(src='./assets/js/p5.play.js' type='text/javascript')
+    script(src='./assets/js/asteroidgame.js' type='text/javascript')
+    link(rel='stylesheet' href='https://unpkg.com/swiper@7.3.3/swiper-bundle.min.css')
+  body(oncontextmenu="return false" )
+    // ==================== HEADER ====================
+    header#header.header
+      nav.nav.container
+        a.nav-logo(href='#') Sanat
+        #nav-menu.nav-menu
+          ul.nav-list.grid
+            li.nav-item
+              a.nav-link(href='#home')
+                i.uil.uil-estate.nav-icon
+                | Home
+            li.nav-item
+              a.nav-link(href='#about')
+                i.uil.uil-user.nav-icon
+                | About
+            li.nav-item
+              a.nav-link(href='#skills')
+                i.uil.uil-file-alt.nav-icon
+                | Skills
+            li.nav-item
+              a.nav-link(href='#portfolio')
+                i.uil.uil-scenery.nav-icon
+                | Portfolio
+            li.nav-item
+              a.nav-link(href='#contact')
+                i.uil.uil-message.nav-icon
+                | Contact me
+          i#nav-close.uil.uil-times.nav-close
+        .nav-btns
+          i.uil.uil-moon.change-theme#theme-button
+          #nav-toggle.nav-toggle
+            i.uil.uil-angle-double-up(title='open drawer')
+    #fullpage
+      #bgCanvas
+      // ==================== MAIN ====================
+      main.main
+        // ==================== HOME ====================
+        section#home.home.section
+          .home-container.container.grid
+            .home-content.grid
+              .home-social.animate__animated.animate__slideInLeft
+                a.home-social-icon(href='https://github.com/sanatg' target='_blank')
+                  i.uil.uil-github-alt
+                a.home-social-icon(href='mailto:sanatasgsih@gmail.com')
+                  i.uil.uil-envelope-alt
+                a.home-social-icon(href='tel:+919667387999')
+                  i.uil.uil-phone
+              .home-img
+                img.home-blob-img(src='./assets/img/design.png')
+
+              div.home-data.animate__animated.animate__slideInLeft.animate_slow
+                h1.home-title.animate__animated.animate__bounce.animate__delay-3s Hi, I'am Sanat
+                h3.home-subtitle Developer
+                p.home-description I am a self-taught developer with a passion for creating and learning new things. I have a strong background in Web Development and have worked on multiple projects.
+                a.button.button--flex(href="#contact") Contact Me
+                  i.uil.uil-message.button-icon
+
+            div.home-scroll
+              a.home-scroll-button.button--flex(href="#about")
+                i.uil.uil-mouse-alt.home-scroll-mouse
+                span.home-scroll-name Awesomeness Ahead
+                i.uil.uil-arrow-down.home-scroll
+
+
+        // ==================== ABOUT ====================
+        section#about.about.section.animate__animated.animate__slideInLeft.animate_slow
+          h2.section-title About Me
+          span.section-subtitle My Introduction
+          .about-container.container.grid
+            img.about-img(src='./assets/img/about.png' alt='about')
+
+            .about-data
+              p.about-description I am Sanat Gupta a 14 year old from india who loves programming. I am a self-taught developer, a fan of open source and a lover of cyber security. I also love to contribute to the open source community. 
+                div
+                  span.about-info-title 10+
+                  span.about-info-name Completed 
+                    br
+                    | Projects
+        // ==================== SKILLS Section ====================
+        section#skills.skills.section.animate__animated.animate__slideInLeft.animate_slow
+          h2.section-title Skills
+          span.section-subtitle My Skills
+          .skills-container.container.grid
+            div
+              // ==================== Skill 1====================
+              .skills-content.skills-open
+                .skills-header
+                  i.uil.uil-brackets-curly.skills-icon
+                  div
+                    h1.skill-title Frontend Development
+                  i.uil.uil-angle-down.skill-arrow
+
+                .skills-list.grid
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name HTML 5
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name CSS 3
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name JavaScript
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name React JS
+
+              // ==================== Skill 2====================
+              .skills-content.skills-close
+                .skills-header
+                  i.uil.uil-server.skills-icon
+                  div
+                    h1.skill-title Backend Development
+                  i.uil.uil-angle-down.skill-arrow
+
+                .skills-list.grid
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Node JS
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Express JS
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Firebase
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Supabase
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Python
+              // ==================== Skill 3====================
+              .skills-content.skills-close
+                .skills-header
+                  i.uil.uil-swatchbook.skills-icon
+                  div
+                    h1.skill-title Design
+                  i.uil.uil-angle-down.skill-arrow
+
+                .skills-list.grid
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Figma
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Gimp
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Darktable
+              // ==================== Skill 4====================
+              .skills-content.skills-close
+                .skills-header
+                  i.uil.uil-icons.skills-icon
+                  div
+                    h1.skill-title Game Development
+                  i.uil.uil-angle-down.skill-arrow
+
+                .skills-list.grid
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Unreal Engine
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Blender
+                  .skills-data
+                    .skills-titles
+                      h3.skills-name Zbrush
+        // ==================== PORTFOLIO ====================
+        section#portfolio.portfolio.section.animate__animated.animate__slideInLeft.animate_slow
+          h2.section-title Portfolio
+          span.section-subtitle My most recent work
+
+          div.portfolio-container.container.swiper
+            div.swiper-wrapper
+              // ==================== PORTFOLIO 1 ====================
+              .portfolio-content.grid.swiper-slide
+                img.portfolio-img(src="./assets/img/password.png" alt="portfolio-1")
+                div.portfolio-data
+                  h3.portfolio-title Password Maker
+                  p.portfolio-description A password generator that generates random passwords and store them in the database encrypted with AES 256-bit key.
+                  a.button.button--flex.button--small.portfolio-button(href="https://sanatg.github.io/passwordmaker.in-2/" target="_blank") Check out
+                    i.uil.uil-arrow-right.button-icon
+              // ==================== PORTFOLIO 2 ====================
+              .portfolio-content.grid.swiper-slide
+                img.portfolio-img(src="./assets/img/socially.png" alt="portfolio-1")
+                div.portfolio-data
+                  h3.portfolio-title Socially
+                  p.portfolio-description Its a incedent management which lets you report problems around your neighbourhood anonymously.
+                  a.button.button--flex.button--small.portfolio-button(href="https://sanatg.github.io/socially" target="_blank") Check out
+                    i.uil.uil-arrow-right.button-icon
+              // ==================== PORTFOLIO 3 ====================
+              .portfolio-content.grid.swiper-slide
+                img.portfolio-img(src="./assets/img/indiakart.png" alt="portfolio-1")
+                div.portfolio-data
+                  h3.portfolio-title Indiakart
+                  p.portfolio-description A protoype dashboard of a delivery company like fedex built with tailwindcss.
+                  a.button.button--flex.button--small.portfolio-button(href="https://indiakart.bitbucket.io/" target="_blank") Check out
+                    i.uil.uil-arrow-right.button-icon
+            // Add Arrows
+            .swiper-button-next
+              i.uil.uil-angle-right-b.swiper-portfolio-icon
+            .swiper-button-prev
+              i.uil.uil-angle-left-b.swiper-portfolio-icon
+            // Add Pagination
+            .swiper-pagination
+        // ==================== CONTACT ME ====================
+        section#contact.contact.section.animate__animated.animate__slideInLeft.animate_slow
+          h2.section-title Contact Me
+          span.section-subtitle Get in touch
+
+          div.contact-container.container.grid
+            div
+              .contact-information
+                i.uil.uil-phone.contact-icon
+                div
+                  h3.contact-title Call Me
+                  span.contact-subtitle +919667387999
+
+              .contact-information
+                i.uil.uil-envelope.contact-icon
+                div
+                  h3.contact-title Mail Me
+                  span.contact-subtitle sanatasgsih@gmail.com
+            form.contact-form.grid
+              div.contact-inputs.grid
+                div.contact-content
+                  label.contact-label(for = "") Name
+                  input.contact-input
+                div.contact-content
+                  label.contact-label(for = "") Email
+                  input.contact-input(type = "email")
+              div.contact-content
+                label.contact-label(for = "") Project
+                input.contact-input(type = "text")
+              div.contact-content
+                label.contact-label(for = "") Message
+                textarea.contact-input(cols = "0" rows = "7")
+
+              div
+                a.button.button--flex(href = "#") Send Message
+                  i.uil.uil-message.button-icon
+      // ==================== FOOTER ====================
+      div#foot
+        footer.footer
+          .footer-bg
+            .footer-container.container.grid
+              div
+                h1.footer-title Sanat Gupta
+                span.footer-subtitle Full Stack Developer
+              ul.footer-links
+                li
+                  a.footer-link(href="#services") Services
+                li
+                  a.footer-link(href="#portfolio") Portfolio
+                li
+                  a.footer-link(href="#contact") Contact
+              div.footer-socials
+                a.footer-social(href = "http://instagram.com/sanat_.gupta" target = "_blank")
+                  i.uil.uil-instagram
+                a.footer-social(href = "https://twitter.com/Unbox_Sanat" target = "_blank")
+                  i.uil.uil-twitter-alt
+                a.footer-social(href = "https://github.com/sanatg" target = "_blank")
+                  i.uil.uil-github
+            p.footer-copy Copyright &#169; 2021 - present Sanat Gupta
+        
+
+      // ==================== SCROLL TOP ====================
+      a.scrollup#scroll-up(href="#")
+        i.uil.uil-angle-up.scrollup-icon
+      // ==================== SWIPER JS ====================
+      script(src='https://unpkg.com/swiper/swiper-bundle.min.js')
+      // ==================== JQUERY ========================
+      script(src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js')
+      // ==================== UI JS ====================
+      script(src='https://code.jquery.com/ui/1.13.0-rc.3/jquery-ui.min.js')
+      // ==================== RAINDROPS JS ====================
+      script(src='./assets/js/raindrops.js')
+      // ==================== MAIN JS ====================
+      script(src='./assets/typescript/dist/index.js')
