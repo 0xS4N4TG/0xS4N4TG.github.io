@@ -136,3 +136,8 @@ jQuery('#foot').raindrops({
     density: 0,
     color: '#2f84a8'
 });
+var delayInMilliseconds = 3000; //1 second
+setTimeout(function () {
+    //your code to be executed after 1 second
+    alert("To play the game use W + A + D keys to move. K to shoot and R to reset");
+}, delayInMilliseconds);
