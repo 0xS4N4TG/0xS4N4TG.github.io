@@ -5,6 +5,8 @@
 
 /* =============== Importing Poppins Font============  */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Sacramento&display=swap');
+
 :root{
 --header-height: 3rem;
 // * ==============colors============== */
@@ -32,6 +34,7 @@
 --h2-font-size: 1.25rem;
 --h3-font-size: 1.125rem;
 --normal-font-size: 0.938rem;
+--medium-font-size:1.5rem;
 --small-font-size: 0.813rem;
 --smaller-font-size: 0.75rem;
 
@@ -319,9 +322,10 @@ img {
   font-size: var(--big-font-size);
 }
 .home-subtitle {
-  font-size: var(--h3-font-size);
+  font-size: var(--h2-font-size);
+  font-family: 'Sacramento', cursive;
   color: var(--text-color);
-  font-weight: var(--font-medium);
+  font-weight: var(--font-semi-bold);
   margin-bottom: var(--mb-0-75);
   animation-iteration-count: infinite;
 }
@@ -354,7 +358,6 @@ img {
   font-weight: var(--font-medium);
   margin-right: var(--mb-0-25);
 }
-
 .home-scroll-arrow {
   font-size: 1.25rem;
 }
@@ -611,7 +614,9 @@ img {
 }
 
 .footer-subtitle {
-  font-size: var(--small-font-size);
+  font-size: var(--medium-font-size);
+  font-family: 'Sacramento', cursive;
+
 }
 
 .footer-links {

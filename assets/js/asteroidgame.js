@@ -40,7 +40,6 @@ function draw() {
   fill(000, 000, 000);
   textAlign(RIGHT);
   textSize(12);
-  text("W + A + D keys to move. K to shoot and R to reset", width-30, 30);
   
   for(var i=0; i<allSprites.length; i++) {
   var s = allSprites[i];
